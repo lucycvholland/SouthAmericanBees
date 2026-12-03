@@ -139,3 +139,13 @@ Derived datasets, including cleaned occurrence records, frescalo outputs, climat
 ## Citation
 
 (The manuscript citation and DOI will be added once the manuscript is complete)
+
+## Adaptable occurrence-cleaning and Frescalo workflow
+
+An additional set of scripts is provided in `Adaptable_workflow/`.
+
+These scripts represent a more flexible version of the occurrence-cleaning and frescalo workflow, developed to allow users to modify data cleaning options, filtering thresholds, study regions and frescalo parameters through configuration files.
+
+The adaptable scripts are not required to reproduce the results reported in the accompanying manuscript.
+
+Further info is provided in `Adaptable_workflow/README.md`.
