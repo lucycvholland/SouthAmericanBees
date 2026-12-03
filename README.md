@@ -18,6 +18,18 @@ The project is organised into three main components:
 
 Each script uses the project working directory as its root, with input data accessed through `Data/` and outputs stored under `Outputs/`.
 
+## GitHub repository contents
+
+Note that this GitHub repository contains the R scripts and documentation for the South American bee occupancy and climate analysis.
+
+The original datasets and outputs are not included in this repository because of their size.
+
+The complete project, including original and archived datasets in `Data/`, generated results in `Outputs/`, and fitted Bayesian models, is stored separately.
+
+The R scripts retain their original names and numbering. They should be run in the order described in the Analysis workflow section.
+
+To reproduce the analysis, the required input datasets must be placed in a `Data/` folder within the project working directory. The scripts then save results to their corresponding `Outputs/` folders.
+
 ## Script numbering
 
 The original script names and numbering have been kept to preserve the sequence of the historical analysis. Some script numbers are therefore absent. S18.5 retains its original numbering, while S22 contains a frescalo wrapper retained for reference only and is not required to run the analysis.
